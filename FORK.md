@@ -4,7 +4,7 @@ This is Giergiel96/herdr, a personal fork of [herdrdev/herdr](https://github.com
 Branch `feat/spaces-group-by-repo` carries every local change on top of upstream `master`.
 Keep this file current: one row per change, so a rebase shows at a glance what has to survive.
 
-Upstream base: `2713feb5` (fix: install opencode and kilo integrations under XDG_CONFIG_HOME (#55, herdr 0.9.5).
+Upstream base: `fc0f99a5` (docs: publish preview documentation).
 
 ## Changes
 
